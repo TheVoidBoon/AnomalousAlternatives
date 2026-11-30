@@ -1,0 +1,13 @@
+{
+  "itemGroup.anomalousalternatives": "Example Mod Tab",
+  "block.anomalousalternatives.example_block": "Example Block",
+  "item.anomalousalternatives.example_item": "Example Item",
+
+  "anomalousalternatives.configuration.title": "AnomalousAlternatives Configs",
+  "anomalousalternatives.configuration.section.anomalousalternatives.common.toml": "AnomalousAlternatives Configs",
+  "anomalousalternatives.configuration.section.anomalousalternatives.common.toml.title": "AnomalousAlternatives Configs",
+  "anomalousalternatives.configuration.items": "Item List",
+  "anomalousalternatives.configuration.logDirtBlock": "Log Dirt Block",
+  "anomalousalternatives.configuration.magicNumberIntroduction": "Magic Number Text",
+  "anomalousalternatives.configuration.magicNumber": "Magic Number"
+}
